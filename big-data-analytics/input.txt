@@ -1,0 +1,6 @@
+big data is transforming the world
+data science and big data analytics are powerful tools
+apache spark is a fast and general engine for big data processing
+hadoop and spark are widely used in distributed computing
+big data technologies help organizations make better decisions
+machine learning and data mining are important in big data
